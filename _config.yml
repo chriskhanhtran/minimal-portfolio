@@ -1,20 +1,19 @@
-title: <p align="center"> Chris Tran </p>
+title: <p align="center">Nicha Runglerdkriangkrai</p>
 
 logo: "/images/picture.png?raw=true"
 
 description:
   <p align="center">
   <a href="pdf/resume.pdf">Resume</a> |
-  <a href="https://www.linkedin.com/in/chriskhanhtran/">LinkedIn</a> |
-  <a href="https://github.com/chriskhanhtran">GitHub</a>
+  <a href="https://www.linkedin.com/in/nicha-runglerdkriangkrai/">LinkedIn</a> |
+  <a href="https://github.com/nichaaaaaaar37">GitHub</a>
   </p>
   
   <p align="justify">
-  I am pursing MS degree in Business Analytics at Simon Business School, University of Rochester.
-  <br><br>
-  I am currently a Machine Learning Research Intern at Skim AI Technologies with a focus on NLP and Deep Learning research.
+  Data Engineer, who is passionate about cloud technologies, data pipelines, and scalable architecture. 
+  A Python enthusiast who loves solving challenges and building reliable cloud solutions.
   <br><br>
   </p>
-  
+
 theme: jekyll-theme-minimal
-google_analytics: UA-145578661-1 # Google Analytics tracking ID
+google_analytics: ""
