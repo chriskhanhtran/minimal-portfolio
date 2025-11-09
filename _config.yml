@@ -15,5 +15,7 @@ description:
   <br><br>
   </p>
 
-theme: -jekyll-theme-minimal
+
+theme: minimal-portfolio
+
 google_analytics: ""
